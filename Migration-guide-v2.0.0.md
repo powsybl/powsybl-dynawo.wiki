@@ -3,6 +3,7 @@
 ## Dynawaltz
 
 * `String componentId` has been added to the parameter set and is now required by various methods.
+* Various classes have been moved from `com.powsybl.dynawaltz.models` package to the new `com.powsybl.dynawaltz.models.macroconnections` package.
 
 ## Refactoring
 
