@@ -1,12 +1,18 @@
 # Breaking changes
 
+## Dynawaltz
+
+* `String componentId` has been added to the parameter set and is now required by various methods.
+
 ## Refactoring
 
-### OmegaRefGenerator 
-
-`OmegaRefGenerator` has been renamed `SynchronizedGeneratorModel`.
-
-
+* `OmegaRefGenerator` has been renamed `SynchronizedGeneratorModel`.
+* `GeneratorSynchronous` has been renamed `SynchronousGenerator`.
+* `svc` has been renamed `svarc`.
+* `AbstractNetworkModel` has been renamed `AbstractDefaultModel`.
+* `EquipmentBlackBoxModelModel` has been renamed `EquipmentBlackBoxModel`.
+* `HvdcPv` has been renamed `HvdcP`.
+* `-Model` suffix has been removed from various bbm subclasses. For instance `DefaultBusModel` has been renamed `DefaultBus`.
 
 # Compatibility
 
