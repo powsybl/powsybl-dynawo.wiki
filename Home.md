@@ -13,7 +13,8 @@ Models are listed in [models.json](../../blob/main/dynawaltz/src/main/resources/
 The list is divided in categories each linked to a dedicated builder.  
 #### Categories properties
 * defaultLib : name of the default library  
-* libs : list of dynawo libraries supported for this category 
+* libs : list of dynawo libraries supported for this category  
+
 The list is statically loaded via [ModelConfigLoader](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/builders/ModelConfigLoader.java) services and thus can be extended.  
 #### Library properties
 * lib: library name used in dynawo
