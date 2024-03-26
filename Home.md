@@ -68,14 +68,14 @@ For example [controllable load](../../blob/main/dynawaltz/src/main/java/com/pows
 * Add a new model category with the new lib(s) and defaultLib in [models.json](../../blob/main/dynawaltz/src/main/resources/models.json)
 * Add the following classes in [models package](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models):
     * A new builder linked to the new category extending [AbstractEquipmentModelBuilder](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/builders/AbstractEquipmentModelBuilder.java) or [AbstractAutomationSystemModelBuilder](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/automationsystems/AbstractAutomationSystemModelBuilder.java)
-        * in [ModelConfigLoaderImpl::BUILDER_CONFIGS](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/builders/ModelConfigLoaderImpl.java) add a new BuilderConfig for the new builder
+        * in [ModelConfigLoaderImpl::BUILDER_CONFIGS](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/builders/ModelConfigLoaderImpl.java) add a new BuilderConfig
         * add a new test case in [DefaultLibBuilderTest](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/builders/DefaultLibBuilderTest.java)
     * A new model extending [AbstractEquipmentBlackBoxModel](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/AbstractEquipmentBlackBoxModel.java) or [AbstractPureDynamicBlackBoxModel](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/AbstractPureDynamicBlackBoxModel.java)
         * add a new test in [xml package](../../blob/main/dynawaltz/src//test/java/com/powsybl/dynawaltz/xml)
 * if the new model is an equipment, add the following classes:
-    * A default model extending at least [AbstractDefaultModel](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/defaultmodels/AbstractDefaultModel.java)
-    * A common interface between the default and dynamic model extending at least [Model](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/Model.java)
-    * A new [DefaultModelConfiguration](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/defaultmodels/DefaultModelConfiguration.java) enum type
+    * Default model extending at least [AbstractDefaultModel](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/defaultmodels/AbstractDefaultModel.java)
+    * Common interface between the default and dynamic model extending at least [Model](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/Model.java)
+    * New [DefaultModelConfiguration](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/defaultmodels/DefaultModelConfiguration.java) enum type
 
 - Migration guides
   - *[powsybl-core 2.0.0](Migration-guide-v2.0.0) (in progress)*
