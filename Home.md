@@ -53,8 +53,29 @@ The list is statically loaded via [ModelConfigLoader](../../blob/main/dynawaltz/
 ### Java classes naming convention
 * Equipment: a dynamic model matching an IIDM equipment (generator, load, ...)
 * Pure dynamic: a dynamic model without IIDM equipment (automation system or event)
-* DefaultXXX: default dynamic model used when no dynamic model has been specified
-* XXXModel: interface of a dynamic model used for macro connection creation
+* DefaultXXX: default dynamic model used when no dynamic model has been specified for an equipment required for macro connection
+* XXXModel: dynamic model interface used for macro connection creation
+
+### Add a new dynamic model
+#### Add a model with an existing category and model creating the expected dyd info:
+In [models.json](../../blob/main/dynawaltz/src/main/resources/models.json) add the new lib in the libs array (see [[supported models|wiki#supported-models]]
+
+### Add a new model with a existing category
+If only some dyd properties differ from the existing models, it's easier to add a subclass model without creating a new category.
+For example [controllable load](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/loads/BaseLoadControllable.java) differ from base load on DeltaP properties but use the same category and builder.
+
+### Add an all new model
+* Add a new model category with the new lib(s) and defaultLib in [models.json](../../blob/main/dynawaltz/src/main/resources/models.json)
+* Add the following classes in [models package](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models):
+    * A new builder linked to the new category extending [AbstractEquipmentModelBuilder](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/builders/AbstractEquipmentModelBuilder.java) or [AbstractAutomationSystemModelBuilder](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/automationsystems/AbstractAutomationSystemModelBuilder.java)
+        * in [ModelConfigLoaderImpl::BUILDER_CONFIGS](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/builders/ModelConfigLoaderImpl.java) add a new BuilderConfig for the new builder
+        * add a new test case in [DefaultLibBuilderTest](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/builders/DefaultLibBuilderTest.java)
+    * A new model extending [AbstractEquipmentBlackBoxModel](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/AbstractEquipmentBlackBoxModel.java) or [AbstractPureDynamicBlackBoxModel](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/AbstractPureDynamicBlackBoxModel.java)
+        * add a new test in [xml package](../../blob/main/dynawaltz/src//test/java/com/powsybl/dynawaltz/xml)
+* if the new model is an equipment, add the following classes:
+    * A default model extending at least [AbstractDefaultModel](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/defaultmodels/AbstractDefaultModel.java)
+    * A common interface between the default and dynamic model extending at least [Model](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/Model.java)
+    * A new [DefaultModelConfiguration](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/defaultmodels/DefaultModelConfiguration.java) enum type
 
 - Migration guides
   - *[powsybl-core 2.0.0](Migration-guide-v2.0.0) (in progress)*
