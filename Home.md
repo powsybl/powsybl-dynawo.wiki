@@ -41,14 +41,14 @@ The list is statically loaded via [ModelConfigLoader](../../blob/main/dynawaltz/
 * LoadTwoTransformersBuilder
 * LoadOneTransformerTapChangerBuilder
 * LoadTwoTransformersTapChangersBuilder
-#### Automatons
-* TapChangerAutomatonBuilder
-* TapChangerBlockingAutomatonBuilder
-* UnderVoltageAutomatonBuilder
-* CurrentLimitAutomatonBuilder
-* CurrentLimitTwoLevelsAutomatonBuilder
-* PhaseShifterPAutomatonBuilder
-* PhaseShifterIAutomatonBuilder
+#### Automation Systems
+* TapChangerAutomationSystemBuilder
+* TapChangerBlockingAutomationSystemBuilder
+* UnderVoltageAutomationSystemBuilder
+* DynamicOverloadManagementSystemBuilder
+* DynamicTwoLevelsOverloadManagementSystemBuilder
+* PhaseShifterPAutomationSystemBuilder
+* PhaseShifterIAutomationSystemBuilder
 
 ### Java classes naming convention
 * Equipment: a dynamic model matching an IIDM equipment (generator, load, ...)
