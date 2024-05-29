@@ -58,7 +58,7 @@ The list is statically loaded via [ModelConfigLoader](../../blob/main/dynawaltz/
 
 ### Add a new dynamic model
 #### Add a model with an existing category and model creating the expected dyd info:
-In [models.json](../../blob/main/dynawaltz/src/main/resources/models.json) add the new lib in the libs array (see [[supported models|wiki#supported-models]]
+In [models.json](../../blob/main/dynawaltz/src/main/resources/models.json) add the new lib in the libs array (see [[supported models|#supported-models]])
 
 ### Add a new model with a existing category
 If only some dyd properties differ from the existing models, it's easier to add a subclass model without creating a new category.
