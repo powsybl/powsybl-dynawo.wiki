@@ -1,5 +1,9 @@
 Welcome to the powsybl-dynawo wiki!
 
+# Migration guides
+  - [powsybl-dynawo 2.5.0](Migration-guide-v2.5.0)
+  - [powsybl-dynawo 2.0.0](Migration-guide-v2.0.0)
+
 # Getting started - Documentation
 
 Please visit [[our documentation website|http://powsybl.org]] to get started.
@@ -77,5 +81,3 @@ For example [controllable load](../../blob/main/dynawaltz/src/main/java/com/pows
     * Common interface between the default and dynamic model extending at least [Model](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/Model.java)
     * New [DefaultModelConfiguration](../../blob/main/dynawaltz/src/main/java/com/powsybl/dynawaltz/models/defaultmodels/DefaultModelConfiguration.java) enum type
 
-- Migration guides
-  - *[powsybl-core 2.0.0](Migration-guide-v2.0.0) (in progress)*
