@@ -1,4 +1,4 @@
-## Prioritize simplifiers
+## Models simplifiers
 Starting from this release, `ModelsSimplifier` has been split into two type of simplifiers: `ModelsRemovalSimplifier` and `ModesSubstitutionSimplifier`. Hence, you need to replace `ModelsSimplifier` interface in your implementations with one of the new simplifiers interfaces.
 
 ## Dynawo logs
