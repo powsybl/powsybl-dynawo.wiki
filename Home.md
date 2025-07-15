@@ -1,6 +1,9 @@
 Welcome to the powsybl-dynawo wiki!
 
 # Migration guides
+  - [powsybl-dynawo 2.9.0](Migration-guide-v2.9.0)
+  - [powsybl-dynawo 2.8.0](Migration-guide-v2.8.0)
+  - [powsybl-dynawo 2.7.0](Migration-guide-v2.7.0)
   - [powsybl-dynawo 2.6.0](Migration-guide-v2.6.0)
   - [powsybl-dynawo 2.5.0](Migration-guide-v2.5.0)
   - [powsybl-dynawo 2.0.0](Migration-guide-v2.0.0)
