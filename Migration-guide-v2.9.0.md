@@ -6,3 +6,7 @@ DynawoSimulationParameters `modelsParameters`, `networkParameters` and `solverPa
 * `modelsParametersFilePath`
 * `networkParametersFilePath` and `networkParametersSetId`
 * `solverParametersFilePath` and `solverParametersSetId`
+
+## `ModelConfigLoader` interface update:
+`getModelConfigFileName` method has been removed.   
+`loadModelConfigs` default method has been removed -> add specific implementation.
