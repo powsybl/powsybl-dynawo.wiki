@@ -1,0 +1,8 @@
+## List model simplifiers
+Replace `useModelSimplifiers` boolean with `modelSimplifiers` string list in `config.yml`.
+`ModelsRemovalSimplifier` and `ModelsSubstitutionSimplifier` implementation have to implements :
+- `String getName()`
+- `String getDescription()`
+
+## Step model name
+Use `ActivePowerVariation` instead of `Step` in groovy and json inputs.
