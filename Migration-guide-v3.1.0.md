@@ -6,3 +6,13 @@ Replace `useModelSimplifiers` boolean with `modelSimplifiers` string list in `co
 
 ## Step model name
 Use `ActivePowerVariation` instead of `Step` in groovy and json inputs.
+
+## Change timeline export default parameter from TXT to XML
+In order to keep timeline export in  `TXT` exportMode have to be set.  
+In `config.yml` :
+```yaml
+dynawo-simulation-default-parameters:
+  timeline.exportMode: TXT
+```
+Or programmatically :
+`DynawoSimulationParameters.load().setTimelineExportMode(ExportMode.TXT);`
