@@ -16,3 +16,14 @@ dynawo-simulation-default-parameters:
 ```
 Or programmatically :
 `DynawoSimulationParameters.load().setTimelineExportMode(ExportMode.TXT);`
+
+
+## Simplify `SynchronousGenerator` constructor
+The `SynchronousGenerator` constructor has been simplified from :   
+`SynchronousGenerator(Generator generator, String parameterSetId, ModelConfig modelConfig, EnumGeneratorComponent generatorComponent)`
+
+to :
+
+`SynchronousGenerator(Generator generator, String parameterSetId, ModelConfig modelConfig)`
+
+`EnumGeneratorComponent` will be created from `ModelConfig`.
