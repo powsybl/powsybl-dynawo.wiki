@@ -20,6 +20,7 @@ Default value change (from `LoadFlowParameters`):
 `ParametersSet` methods:
 - `addReference(String name, ParameterType type, String origData, String origName, String componentId)`
 - `addReference(String name, ParameterType type, String origData, String origName)`
+
 have been replaced with:
 - `addReference(String name, ParameterType type, String origName, String componentId)`
 - `addReference(String name, ParameterType type, String origName)`
